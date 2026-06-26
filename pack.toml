@@ -1,0 +1,13 @@
+name = "backrooms"
+author = "me"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4dfec0943dc7f2f30ba225b693a3aa4cbe4946cffb89ab8dafb358898173ad47"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "1.20.1"
